@@ -1,4 +1,5 @@
 LD = ld
+AS = as
 
 TARGET = hello
 SOURCE = $(TARGET).s
